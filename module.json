@@ -1,0 +1,35 @@
+{
+  "id": "hide-npc-initiative-in-chat",
+  "title": "Hide NPC initiative in chat",
+  "description": "Simple module that hides initiative rolls for NPCs. It only works for PF2e (it's using PF2e specific actor properties to recognize its type).",
+  "version": "#{VERSION}#",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "esmodules": ["scripts/module.js"],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "manifest": "https://raw.githubusercontent.com/foundryvtt/pf2e/master/system.pf2e.json",
+        "compatibility": {
+          "minimum": "8"
+        }
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Paweł Muchowski",
+      "url": "https://github.com/pmuchowski91"
+    }
+  ],
+  "socket": false,
+  "url": "#{URL}#",
+  "manifest": "#{MANIFEST}#",
+  "download": "#{DOWNLOAD}#",
+  "license": "LICENSE",
+  "readme": "README.md"
+}
