@@ -1,0 +1,1 @@
+# hide-npc-initiative-in-chat
